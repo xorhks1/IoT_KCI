@@ -1,0 +1,24 @@
+{
+  "report_sha256": "bfc930dcd598bf6cce96f823f4b448f4ece7198631cbc5c566d52913bca410f3",
+  "basis": "2026-12-02 13-page condensed report; table values are copied, not recomputed or cherry-picked",
+  "report_sections": [
+    "Project overview",
+    "SimpleNet",
+    "SuperSimpleNet",
+    "Compression methods",
+    "Experiments",
+    "Results",
+    "Limitations"
+  ],
+  "excluded_public_material": [
+    "Student IDs",
+    "Private server addresses",
+    "Dataset images",
+    "Model weights",
+    "Full report document"
+  ],
+  "changes_since_report": [
+    "Section 1.2 application and extension is a prospective discussion, not a measured deployment result",
+    "Use RTX A6000 as the GPU name"
+  ]
+}

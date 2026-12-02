@@ -1,0 +1,707 @@
+{
+  "updated_utc": "2026-11-18T02:56:34.266291+00:00",
+  "dataset": "visa",
+  "completed_categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "macaroni1",
+    "macaroni2",
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4",
+    "pipe_fryum"
+  ],
+  "results": {
+    "original": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 13.453381553789361,
+          "I_AUROC": 96.43,
+          "FPR95_percent": 6.923638441637022,
+          "normal_image_pixel_FPR95_percent": 2.469482421875,
+          "small_region_hit_percent": 91.88311688311688
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 55.74710720711153,
+          "I_AUROC": 83.15,
+          "FPR95_percent": 10.096068688925982,
+          "normal_image_pixel_FPR95_percent": 7.8627268473307295,
+          "small_region_hit_percent": 75.43859649122807
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 57.93016301914643,
+          "I_AUROC": 91.40000000000002,
+          "FPR95_percent": 2.650346637211626,
+          "normal_image_pixel_FPR95_percent": 0.078216552734375,
+          "small_region_hit_percent": 70.13888888888889
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 37.550865184629245,
+          "I_AUROC": 98.92,
+          "FPR95_percent": 3.879678150623388,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 64.62395543175488
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 42.730439486003505,
+          "I_AUROC": 98.06,
+          "FPR95_percent": 17.181788543863828,
+          "normal_image_pixel_FPR95_percent": 8.730438232421875,
+          "small_region_hit_percent": 90.64327485380117
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 7.051618533104325,
+          "I_AUROC": 94.62,
+          "FPR95_percent": 2.0042759984268574,
+          "normal_image_pixel_FPR95_percent": 0.794647216796875,
+          "small_region_hit_percent": 86.86868686868688
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 4.05687496774876,
+          "I_AUROC": 71.50000000000001,
+          "FPR95_percent": 14.300543639396171,
+          "normal_image_pixel_FPR95_percent": 14.035888671875,
+          "small_region_hit_percent": 92.89617486338798
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 75.75764149666868,
+          "I_AUROC": 95.7,
+          "FPR95_percent": 1.449283805022287,
+          "normal_image_pixel_FPR95_percent": 0.0865936279296875,
+          "small_region_hit_percent": 63.78600823045267
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 11.5982117494681,
+          "I_AUROC": 96.23,
+          "FPR95_percent": 5.138537760270531,
+          "normal_image_pixel_FPR95_percent": 1.2819976806640625,
+          "small_region_hit_percent": 81.40350877192982
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 21.288049364805854,
+          "I_AUROC": 94.14851485148516,
+          "FPR95_percent": 5.1077108869832895,
+          "normal_image_pixel_FPR95_percent": 1.4213788627397896,
+          "small_region_hit_percent": 68.26568265682657
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 34.592507899163905,
+          "I_AUROC": 98.48514851485149,
+          "FPR95_percent": 7.647840393959325,
+          "normal_image_pixel_FPR95_percent": 1.45435899791151,
+          "small_region_hit_percent": 88.80597014925374
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 56.221752361319176,
+          "I_AUROC": 97.5,
+          "FPR95_percent": 2.8501848696456022,
+          "normal_image_pixel_FPR95_percent": 0.07562255859375,
+          "small_region_hit_percent": 69.45945945945947
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 34.831551068579905,
+        "I_AUROC": 93.01197194719472,
+        "FPR95_percent": 6.602491484663826,
+        "normal_image_pixel_FPR95_percent": 3.190945972572721,
+        "small_region_hit_percent": 78.68444362906558
+      }
+    },
+    "anchor": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 14.700649475738183,
+          "I_AUROC": 96.19,
+          "FPR95_percent": 5.631259547247967,
+          "normal_image_pixel_FPR95_percent": 1.9734954833984373,
+          "small_region_hit_percent": 91.55844155844156
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 54.272401802059875,
+          "I_AUROC": 80.56666666666668,
+          "FPR95_percent": 13.401062015801338,
+          "normal_image_pixel_FPR95_percent": 10.898539225260416,
+          "small_region_hit_percent": 82.45614035087719
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 56.34864939762502,
+          "I_AUROC": 94.30000000000001,
+          "FPR95_percent": 2.927856001725161,
+          "normal_image_pixel_FPR95_percent": 0.115997314453125,
+          "small_region_hit_percent": 74.30555555555556
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 38.33201785593132,
+          "I_AUROC": 98.68,
+          "FPR95_percent": 3.7156045755227964,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 63.231197771587745
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 42.12030756790091,
+          "I_AUROC": 95.16,
+          "FPR95_percent": 17.723585684343632,
+          "normal_image_pixel_FPR95_percent": 9.83966064453125,
+          "small_region_hit_percent": 91.22807017543859
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 6.446416587979279,
+          "I_AUROC": 92.54,
+          "FPR95_percent": 4.083270921279759,
+          "normal_image_pixel_FPR95_percent": 2.5230712890625,
+          "small_region_hit_percent": 88.88888888888889
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 3.8117874242799985,
+          "I_AUROC": 77.59,
+          "FPR95_percent": 21.147042112497143,
+          "normal_image_pixel_FPR95_percent": 20.948410034179688,
+          "small_region_hit_percent": 94.53551912568307
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 76.69326487264986,
+          "I_AUROC": 96.32000000000001,
+          "FPR95_percent": 1.4073481193864743,
+          "normal_image_pixel_FPR95_percent": 0.087890625,
+          "small_region_hit_percent": 64.60905349794238
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 11.573775539541973,
+          "I_AUROC": 93.35,
+          "FPR95_percent": 5.491885195493226,
+          "normal_image_pixel_FPR95_percent": 1.7461090087890625,
+          "small_region_hit_percent": 81.75438596491227
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 22.55151128946413,
+          "I_AUROC": 94.07920792079209,
+          "FPR95_percent": 5.287283574765178,
+          "normal_image_pixel_FPR95_percent": 1.8577046913675743,
+          "small_region_hit_percent": 71.95571955719558
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 31.418457416096523,
+          "I_AUROC": 98.40594059405942,
+          "FPR95_percent": 12.04625913407903,
+          "normal_image_pixel_FPR95_percent": 4.819616940942141,
+          "small_region_hit_percent": 91.29353233830845
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 54.582967211369024,
+          "I_AUROC": 98.68,
+          "FPR95_percent": 2.760554535798619,
+          "normal_image_pixel_FPR95_percent": 0.13275146484375,
+          "small_region_hit_percent": 69.45945945945947
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 34.404350536719676,
+        "I_AUROC": 92.98848459845985,
+        "FPR95_percent": 7.968584284828361,
+        "normal_image_pixel_FPR95_percent": 4.578603893485662,
+        "small_region_hit_percent": 80.43966368702422
+      }
+    },
+    "magnitude": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 15.236074651995413,
+          "I_AUROC": 95.38,
+          "FPR95_percent": 7.294225411885323,
+          "normal_image_pixel_FPR95_percent": 3.2145538330078125,
+          "small_region_hit_percent": 92.85714285714286
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 48.540151668765674,
+          "I_AUROC": 78.61666666666667,
+          "FPR95_percent": 14.932287425789179,
+          "normal_image_pixel_FPR95_percent": 12.513554890950521,
+          "small_region_hit_percent": 79.82456140350878
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 47.704934563628356,
+          "I_AUROC": 94.7,
+          "FPR95_percent": 3.154869835113777,
+          "normal_image_pixel_FPR95_percent": 0.23583984375,
+          "small_region_hit_percent": 74.30555555555556
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 34.64908942086135,
+          "I_AUROC": 98.76,
+          "FPR95_percent": 3.785129704365771,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 65.45961002785515
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 40.232432951143316,
+          "I_AUROC": 92.72,
+          "FPR95_percent": 19.188602736485294,
+          "normal_image_pixel_FPR95_percent": 12.515563964843752,
+          "small_region_hit_percent": 91.81286549707602
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 6.862133566125883,
+          "I_AUROC": 88.54,
+          "FPR95_percent": 4.644502392951785,
+          "normal_image_pixel_FPR95_percent": 3.231124877929688,
+          "small_region_hit_percent": 89.14141414141415
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 4.092827772751835,
+          "I_AUROC": 74.37999999999998,
+          "FPR95_percent": 24.217996078103663,
+          "normal_image_pixel_FPR95_percent": 24.148681640625,
+          "small_region_hit_percent": 95.08196721311475
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 73.13149203595371,
+          "I_AUROC": 97.10999999999999,
+          "FPR95_percent": 1.258315851827142,
+          "normal_image_pixel_FPR95_percent": 0.0796966552734375,
+          "small_region_hit_percent": 61.31687242798354
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 11.728053860807591,
+          "I_AUROC": 92.44,
+          "FPR95_percent": 6.761880923336344,
+          "normal_image_pixel_FPR95_percent": 3.0865020751953125,
+          "small_region_hit_percent": 82.10526315789474
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 22.255715416158328,
+          "I_AUROC": 93.2178217821782,
+          "FPR95_percent": 5.303326771452791,
+          "normal_image_pixel_FPR95_percent": 2.133949204246597,
+          "small_region_hit_percent": 70.11070110701108
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 33.37463704902911,
+          "I_AUROC": 98.35643564356435,
+          "FPR95_percent": 11.407654014921723,
+          "normal_image_pixel_FPR95_percent": 4.785564158222463,
+          "small_region_hit_percent": 87.56218905472637
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 46.567428195852,
+          "I_AUROC": 97.7,
+          "FPR95_percent": 3.623337921810333,
+          "normal_image_pixel_FPR95_percent": 0.435516357421875,
+          "small_region_hit_percent": 75.13513513513513
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 32.03124759608938,
+        "I_AUROC": 91.82674367436744,
+        "FPR95_percent": 8.797677422336927,
+        "normal_image_pixel_FPR95_percent": 5.531712291788872,
+        "small_region_hit_percent": 80.39277313153484
+      }
+    },
+    "taylor": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 15.275853848238343,
+          "I_AUROC": 95.5,
+          "FPR95_percent": 6.732951322452606,
+          "normal_image_pixel_FPR95_percent": 2.7057647705078125,
+          "small_region_hit_percent": 92.20779220779221
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 47.076933631705145,
+          "I_AUROC": 79.9,
+          "FPR95_percent": 14.308084485480416,
+          "normal_image_pixel_FPR95_percent": 11.820475260416668,
+          "small_region_hit_percent": 85.96491228070175
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 50.71144070992705,
+          "I_AUROC": 94.56,
+          "FPR95_percent": 3.436309373402724,
+          "normal_image_pixel_FPR95_percent": 0.21359252929687497,
+          "small_region_hit_percent": 71.52777777777779
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 39.75340221432574,
+          "I_AUROC": 99.11999999999999,
+          "FPR95_percent": 3.5940992848712354,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 63.788300835654596
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 40.42091380427315,
+          "I_AUROC": 93.41999999999999,
+          "FPR95_percent": 19.310648443701172,
+          "normal_image_pixel_FPR95_percent": 12.26239013671875,
+          "small_region_hit_percent": 91.81286549707602
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 6.320208800803384,
+          "I_AUROC": 88.94999999999999,
+          "FPR95_percent": 5.131114158381376,
+          "normal_image_pixel_FPR95_percent": 3.6233367919921875,
+          "small_region_hit_percent": 89.14141414141415
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 4.47653193666648,
+          "I_AUROC": 76.74,
+          "FPR95_percent": 25.049691472145874,
+          "normal_image_pixel_FPR95_percent": 24.753204345703125,
+          "small_region_hit_percent": 96.44808743169399
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 78.26625710464499,
+          "I_AUROC": 97.46999999999998,
+          "FPR95_percent": 1.2064768750486734,
+          "normal_image_pixel_FPR95_percent": 0.0616455078125,
+          "small_region_hit_percent": 62.55144032921811
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 11.185060059986032,
+          "I_AUROC": 93.45,
+          "FPR95_percent": 5.743084656290147,
+          "normal_image_pixel_FPR95_percent": 2.057464599609375,
+          "small_region_hit_percent": 80.0
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 22.43357939538749,
+          "I_AUROC": 91.56435643564357,
+          "FPR95_percent": 5.809296317081758,
+          "normal_image_pixel_FPR95_percent": 2.5108866172261757,
+          "small_region_hit_percent": 73.43173431734317
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 35.47999621980703,
+          "I_AUROC": 99.04950495049506,
+          "FPR95_percent": 8.953134035166228,
+          "normal_image_pixel_FPR95_percent": 2.8098229134436883,
+          "small_region_hit_percent": 87.81094527363184
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 51.598305142083575,
+          "I_AUROC": 98.12,
+          "FPR95_percent": 3.250456778885026,
+          "normal_image_pixel_FPR95_percent": 0.2254638671875,
+          "small_region_hit_percent": 70.54054054054055
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 33.58320690565403,
+        "I_AUROC": 92.32032178217821,
+        "FPR95_percent": 8.543778933575602,
+        "normal_image_pixel_FPR95_percent": 5.253670611659555,
+        "small_region_hit_percent": 80.43548421940368
+      }
+    },
+    "defect": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 11.719088573965381,
+          "I_AUROC": 92.67,
+          "FPR95_percent": 9.217178189702361,
+          "normal_image_pixel_FPR95_percent": 5.1277618408203125,
+          "small_region_hit_percent": 92.85714285714286
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 37.96857691688797,
+          "I_AUROC": 79.16666666666666,
+          "FPR95_percent": 21.954068118023827,
+          "normal_image_pixel_FPR95_percent": 19.79522705078125,
+          "small_region_hit_percent": 86.8421052631579
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 36.22109918465912,
+          "I_AUROC": 90.62,
+          "FPR95_percent": 5.398422909744279,
+          "normal_image_pixel_FPR95_percent": 1.087799072265625,
+          "small_region_hit_percent": 69.44444444444444
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 49.08545668021392,
+          "I_AUROC": 98.9,
+          "FPR95_percent": 3.815084027092703,
+          "normal_image_pixel_FPR95_percent": 0.001068115234375,
+          "small_region_hit_percent": 63.50974930362116
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 35.32938950819489,
+          "I_AUROC": 92.52,
+          "FPR95_percent": 20.00163685565859,
+          "normal_image_pixel_FPR95_percent": 15.074005126953125,
+          "small_region_hit_percent": 93.85964912280701
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 4.292563302857366,
+          "I_AUROC": 81.15999999999998,
+          "FPR95_percent": 10.096648432654169,
+          "normal_image_pixel_FPR95_percent": 8.646072387695312,
+          "small_region_hit_percent": 90.9090909090909
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 2.7323811643900493,
+          "I_AUROC": 73.85000000000001,
+          "FPR95_percent": 21.939465121718825,
+          "normal_image_pixel_FPR95_percent": 21.811203002929688,
+          "small_region_hit_percent": 90.1639344262295
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 70.47941584041016,
+          "I_AUROC": 95.28000000000002,
+          "FPR95_percent": 1.6234652198254689,
+          "normal_image_pixel_FPR95_percent": 0.266510009765625,
+          "small_region_hit_percent": 62.96296296296296
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 9.851753576908488,
+          "I_AUROC": 91.17,
+          "FPR95_percent": 9.620785679314228,
+          "normal_image_pixel_FPR95_percent": 6.291748046874999,
+          "small_region_hit_percent": 83.15789473684211
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 20.991628692994635,
+          "I_AUROC": 88.2871287128713,
+          "FPR95_percent": 8.98324642761086,
+          "normal_image_pixel_FPR95_percent": 5.6384096051206685,
+          "small_region_hit_percent": 74.16974169741697
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 32.335128335219224,
+          "I_AUROC": 95.83168316831683,
+          "FPR95_percent": 12.437065476205486,
+          "normal_image_pixel_FPR95_percent": 6.6677433429378095,
+          "small_region_hit_percent": 87.31343283582089
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 39.915117561992076,
+          "I_AUROC": 94.72,
+          "FPR95_percent": 5.370320791301624,
+          "normal_image_pixel_FPR95_percent": 1.528717041015625,
+          "small_region_hit_percent": 81.89189189189189
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 29.24346661155777,
+        "I_AUROC": 89.51462321232123,
+        "FPR95_percent": 10.871448937404368,
+        "normal_image_pixel_FPR95_percent": 7.661355386866202,
+        "small_region_hit_percent": 81.42350337095239
+      }
+    },
+    "defect_nuisance": {
+      "rows": [
+        {
+          "category": "candle",
+          "AP_loc": 12.463249861476868,
+          "I_AUROC": 94.02,
+          "FPR95_percent": 11.582584673751988,
+          "normal_image_pixel_FPR95_percent": 6.977996826171876,
+          "small_region_hit_percent": 93.5064935064935
+        },
+        {
+          "category": "capsules",
+          "AP_loc": 37.46836346444776,
+          "I_AUROC": 77.4,
+          "FPR95_percent": 21.12337964887891,
+          "normal_image_pixel_FPR95_percent": 18.980687459309895,
+          "small_region_hit_percent": 86.8421052631579
+        },
+        {
+          "category": "cashew",
+          "AP_loc": 35.10322489714523,
+          "I_AUROC": 92.62,
+          "FPR95_percent": 5.223211235934711,
+          "normal_image_pixel_FPR95_percent": 1.07940673828125,
+          "small_region_hit_percent": 74.30555555555556
+        },
+        {
+          "category": "chewinggum",
+          "AP_loc": 47.956491121699926,
+          "I_AUROC": 98.74000000000001,
+          "FPR95_percent": 3.812700366848381,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 64.9025069637883
+        },
+        {
+          "category": "fryum",
+          "AP_loc": 35.85212558706423,
+          "I_AUROC": 91.78,
+          "FPR95_percent": 18.41217920570642,
+          "normal_image_pixel_FPR95_percent": 13.4609375,
+          "small_region_hit_percent": 94.15204678362574
+        },
+        {
+          "category": "macaroni1",
+          "AP_loc": 4.292243515746491,
+          "I_AUROC": 83.34,
+          "FPR95_percent": 9.633536112404126,
+          "normal_image_pixel_FPR95_percent": 7.981689453125,
+          "small_region_hit_percent": 88.63636363636364
+        },
+        {
+          "category": "macaroni2",
+          "AP_loc": 3.3476357724956554,
+          "I_AUROC": 75.29,
+          "FPR95_percent": 24.635980632441083,
+          "normal_image_pixel_FPR95_percent": 24.723297119140625,
+          "small_region_hit_percent": 92.89617486338798
+        },
+        {
+          "category": "pcb1",
+          "AP_loc": 72.36821373468739,
+          "I_AUROC": 94.76,
+          "FPR95_percent": 1.5602742506458602,
+          "normal_image_pixel_FPR95_percent": 0.2463226318359375,
+          "small_region_hit_percent": 64.60905349794238
+        },
+        {
+          "category": "pcb2",
+          "AP_loc": 9.590516820072887,
+          "I_AUROC": 90.93,
+          "FPR95_percent": 10.89999391439356,
+          "normal_image_pixel_FPR95_percent": 7.500274658203125,
+          "small_region_hit_percent": 82.80701754385966
+        },
+        {
+          "category": "pcb3",
+          "AP_loc": 19.934896296873163,
+          "I_AUROC": 87.93069306930693,
+          "FPR95_percent": 8.800241348127779,
+          "normal_image_pixel_FPR95_percent": 5.502984075262995,
+          "small_region_hit_percent": 72.32472324723247
+        },
+        {
+          "category": "pcb4",
+          "AP_loc": 33.14141307738344,
+          "I_AUROC": 96.01980198019801,
+          "FPR95_percent": 11.33811416014081,
+          "normal_image_pixel_FPR95_percent": 5.753182892752165,
+          "small_region_hit_percent": 84.5771144278607
+        },
+        {
+          "category": "pipe_fryum",
+          "AP_loc": 38.66685346606531,
+          "I_AUROC": 94.0,
+          "FPR95_percent": 5.541227223764018,
+          "normal_image_pixel_FPR95_percent": 1.593658447265625,
+          "small_region_hit_percent": 78.64864864864865
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 29.182102301263196,
+        "I_AUROC": 89.73587458745875,
+        "FPR95_percent": 11.046951897753138,
+        "normal_image_pixel_FPR95_percent": 7.8167031501123745,
+        "small_region_hit_percent": 81.51731699482637
+      }
+    }
+  },
+  "efficiency": {
+    "original": {
+      "parameters": 33719363.0,
+      "MACs_per_image": 48254943490.0,
+      "median_batch_ms": 190.6388702392578,
+      "peak_allocated_bytes": 5093917184.0,
+      "contended": true
+    },
+    "anchor": {
+      "parameters": 25651009.0,
+      "MACs_per_image": 15222177792.0,
+      "median_batch_ms": 105.62201690673828,
+      "peak_allocated_bytes": 1849849344.0,
+      "contended": true
+    },
+    "magnitude": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 100.47635078430176,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": true
+    },
+    "taylor": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 104.04701614379883,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": true
+    },
+    "defect": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 101.59428787231445,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": true
+    },
+    "defect_nuisance": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 100.662353515625,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": true
+    }
+  },
+  "note": "Fixed-recipe VisA transfer study, single seed; existing normal128-calibrated c512 anchor; all12 categories reported."
+}

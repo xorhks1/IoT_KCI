@@ -1,0 +1,11 @@
+{
+  "gpu_index": 2,
+  "allocator_limit_gib": 12,
+  "process_limit_mib": 14336,
+  "minimum_free_mib_to_start": 15360,
+  "training_duty_cycle": 0.5,
+  "eval_batch": 32,
+  "train_batch_overrides": {},
+  "cpu_metric_datasets": [],
+  "note": "GPU sharing defaults. Batch32 is preserved. Duty-cycle sleep is cooperative, not a hardware utilization quota."
+}

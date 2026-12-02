@@ -1,0 +1,365 @@
+{
+  "experiment": "head_dw128_v1",
+  "accuracy_summary": [
+    {
+      "dataset": "mvtec",
+      "completed": 15,
+      "required": 15,
+      "full_dataset_complete": true,
+      "mean_percent_same_completed_categories": {
+        "original": {
+          "I-AUROC": 98.09923847516377,
+          "AP-det": 99.38034852345784,
+          "seg-I-AUROC": 98.46754908561707,
+          "seg-AP-det": 99.40735260645549,
+          "P-AUROC": 97.52854824066162,
+          "AUPRO": 91.21609489123027,
+          "AP-loc": 50.0904310743014
+        },
+        "light": {
+          "I-AUROC": 96.87295079231262,
+          "AP-det": 98.80687316258748,
+          "seg-I-AUROC": 98.4884266058604,
+          "seg-AP-det": 99.41367069880168,
+          "P-AUROC": 97.4919327100118,
+          "AUPRO": 91.11722230911255,
+          "AP-loc": 49.74792629480362
+        }
+      },
+      "delta_percentage_points": {
+        "I-AUROC": -1.2262876828511509,
+        "AP-det": -0.5734753608703613,
+        "seg-I-AUROC": 0.02087752024333156,
+        "seg-AP-det": 0.006318092346191406,
+        "P-AUROC": -0.0366155306498257,
+        "AUPRO": -0.09887258211772121,
+        "AP-loc": -0.34250477949778
+      }
+    },
+    {
+      "dataset": "visa",
+      "completed": 12,
+      "required": 12,
+      "full_dataset_complete": true,
+      "mean_percent_same_completed_categories": {
+        "original": {
+          "I-AUROC": 93.02032192548116,
+          "AP-det": 94.65748369693756,
+          "seg-I-AUROC": 93.62713793913524,
+          "seg-AP-det": 95.18767545620601,
+          "P-AUROC": 98.41784636179607,
+          "AUPRO": 87.26624647776286,
+          "AP-loc": 34.835547767579556
+        },
+        "light": {
+          "I-AUROC": 84.80395178000133,
+          "AP-det": 88.02678336699803,
+          "seg-I-AUROC": 94.09823020299275,
+          "seg-AP-det": 95.4499140381813,
+          "P-AUROC": 98.31012388070424,
+          "AUPRO": 87.18608915805817,
+          "AP-loc": 34.6688304717342
+        }
+      },
+      "delta_percentage_points": {
+        "I-AUROC": -8.216370145479829,
+        "AP-det": -6.630700329939529,
+        "seg-I-AUROC": 0.4710922638575141,
+        "seg-AP-det": 0.26223858197529637,
+        "P-AUROC": -0.1077224810918267,
+        "AUPRO": -0.0801573197046963,
+        "AP-loc": -0.166717295845352
+      }
+    }
+  ],
+  "efficiency_summary": {
+    "profile_count": 27,
+    "uncontended_count": 24,
+    "contended_profiles": [
+      "profile_mvtec_hazelnut.json",
+      "profile_mvtec_leather.json",
+      "profile_visa_candle.json"
+    ],
+    "aggregation": "median of per-checkpoint median latencies, no other GPU process recorded at block boundaries",
+    "original_latency_ms": 12.46720004081726,
+    "light_latency_ms": 11.176960229873657,
+    "paired_latency_reduction_percent_median": 10.404869852279543,
+    "original_peak_mib": 278.68798828125,
+    "light_peak_mib": 260.7509765625,
+    "parameter_reduction_percent": 13.944747414119297,
+    "mac_reduction_percent": 39.91242821368394
+  },
+  "run_audit": [
+    {
+      "dataset": "mvtec",
+      "category": "bottle",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.40014393311084456
+    },
+    {
+      "dataset": "mvtec",
+      "category": "cable",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.4950259945432966
+    },
+    {
+      "dataset": "mvtec",
+      "category": "capsule",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.47302313505555504
+    },
+    {
+      "dataset": "mvtec",
+      "category": "carpet",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.5558082593691587
+    },
+    {
+      "dataset": "mvtec",
+      "category": "grid",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.47420240737937597
+    },
+    {
+      "dataset": "mvtec",
+      "category": "hazelnut",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.9891954309053512
+    },
+    {
+      "dataset": "mvtec",
+      "category": "leather",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.81127530057824
+    },
+    {
+      "dataset": "mvtec",
+      "category": "metal_nut",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.4208950362593815
+    },
+    {
+      "dataset": "mvtec",
+      "category": "pill",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.5397422808388042
+    },
+    {
+      "dataset": "mvtec",
+      "category": "screw",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.5857082264819958
+    },
+    {
+      "dataset": "mvtec",
+      "category": "tile",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.4568719996213137
+    },
+    {
+      "dataset": "mvtec",
+      "category": "toothbrush",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.2070719018017149
+    },
+    {
+      "dataset": "mvtec",
+      "category": "transistor",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.44881475652076513
+    },
+    {
+      "dataset": "mvtec",
+      "category": "wood",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.511247746033801
+    },
+    {
+      "dataset": "mvtec",
+      "category": "zipper",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.4684525335996619
+    },
+    {
+      "dataset": "visa",
+      "category": "candle",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 2.051625660725274
+    },
+    {
+      "dataset": "visa",
+      "category": "capsules",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.9308277050588125
+    },
+    {
+      "dataset": "visa",
+      "category": "cashew",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.7688351000699266
+    },
+    {
+      "dataset": "visa",
+      "category": "chewinggum",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.808187876621313
+    },
+    {
+      "dataset": "visa",
+      "category": "fryum",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.7943129274543995
+    },
+    {
+      "dataset": "visa",
+      "category": "macaroni1",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.4867683728679548
+    },
+    {
+      "dataset": "visa",
+      "category": "macaroni2",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.4813799647107306
+    },
+    {
+      "dataset": "visa",
+      "category": "pcb1",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.4614246024147401
+    },
+    {
+      "dataset": "visa",
+      "category": "pcb2",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.4697760490562197
+    },
+    {
+      "dataset": "visa",
+      "category": "pcb3",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.4664132057636097
+    },
+    {
+      "dataset": "visa",
+      "category": "pcb4",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 1.5078553517452544
+    },
+    {
+      "dataset": "visa",
+      "category": "pipe_fryum",
+      "batch": 32,
+      "epochs": 300,
+      "resume_epoch": 0,
+      "checkpoint_exists": true,
+      "metric_errors": [],
+      "elapsed_hours": 0.7972468447083763
+    }
+  ],
+  "conclusion": "Lower cost, localization approximately retained, image classification degraded especially on VisA; not accuracy-preserving compression overall. Single seed 42 only."
+}

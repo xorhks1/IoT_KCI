@@ -1,0 +1,305 @@
+{
+  "updated_utc": "2026-11-15T14:33:20.968442+00:00",
+  "completed_categories": [
+    "carpet",
+    "grid",
+    "leather",
+    "tile",
+    "wood"
+  ],
+  "results": {
+    "original": {
+      "rows": [
+        {
+          "category": "carpet",
+          "AP_loc": 42.31366805999489,
+          "I_AUROC": 98.43499197431781,
+          "FPR95_percent": 5.656515665874381,
+          "normal_image_pixel_FPR95_percent": 0.007520403180803572,
+          "small_region_hit_percent": 86.36363636363636
+        },
+        {
+          "category": "grid",
+          "AP_loc": 24.4139950902739,
+          "I_AUROC": 99.83291562238931,
+          "FPR95_percent": 6.676433184255065,
+          "normal_image_pixel_FPR95_percent": 0.23098900204613096,
+          "small_region_hit_percent": 95.67901234567901
+        },
+        {
+          "category": "leather",
+          "AP_loc": 36.781868754198314,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 3.538405554951407,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 97.40259740259741
+        },
+        {
+          "category": "tile",
+          "AP_loc": 51.809190842945796,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 14.81123949226159,
+          "normal_image_pixel_FPR95_percent": 0.10570179332386363,
+          "small_region_hit_percent": 90.0
+        },
+        {
+          "category": "wood",
+          "AP_loc": 37.80110885221218,
+          "I_AUROC": 99.12280701754386,
+          "FPR95_percent": 23.777093440677106,
+          "normal_image_pixel_FPR95_percent": 2.7478669819078947,
+          "small_region_hit_percent": 98.95833333333334
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 38.62396631992502,
+        "I_AUROC": 99.4781429228502,
+        "FPR95_percent": 10.89193746760391,
+        "normal_image_pixel_FPR95_percent": 0.6184156360917386,
+        "small_region_hit_percent": 93.68071588904922
+      }
+    },
+    "anchor": {
+      "rows": [
+        {
+          "category": "carpet",
+          "AP_loc": 45.538579868652995,
+          "I_AUROC": 99.1573033707865,
+          "FPR95_percent": 5.082997794916499,
+          "normal_image_pixel_FPR95_percent": 0.0027247837611607145,
+          "small_region_hit_percent": 86.36363636363636
+        },
+        {
+          "category": "grid",
+          "AP_loc": 24.58669822122341,
+          "I_AUROC": 99.41520467836258,
+          "FPR95_percent": 6.575202579400724,
+          "normal_image_pixel_FPR95_percent": 0.38364955357142855,
+          "small_region_hit_percent": 96.29629629629629
+        },
+        {
+          "category": "leather",
+          "AP_loc": 35.71589874564216,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 3.3880923073950497,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 97.40259740259741
+        },
+        {
+          "category": "tile",
+          "AP_loc": 53.11002834878107,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 13.769065442587625,
+          "normal_image_pixel_FPR95_percent": 0.13825387665719696,
+          "small_region_hit_percent": 80.0
+        },
+        {
+          "category": "wood",
+          "AP_loc": 39.818295895405726,
+          "I_AUROC": 98.94736842105263,
+          "FPR95_percent": 21.7661254742432,
+          "normal_image_pixel_FPR95_percent": 2.5654842979029606,
+          "small_region_hit_percent": 98.95833333333334
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 39.75390021594107,
+        "I_AUROC": 99.50397529404034,
+        "FPR95_percent": 10.11629671970862,
+        "normal_image_pixel_FPR95_percent": 0.6180225023785494,
+        "small_region_hit_percent": 91.80417267917268
+      }
+    },
+    "pruned_untrained": {
+      "rows": [
+        {
+          "category": "carpet",
+          "AP_loc": 31.69839195647665,
+          "I_AUROC": 85.79454253611556,
+          "FPR95_percent": 62.49562117892774,
+          "normal_image_pixel_FPR95_percent": 65.68963187081474,
+          "small_region_hit_percent": 100.0
+        },
+        {
+          "category": "grid",
+          "AP_loc": 2.620791436587808,
+          "I_AUROC": 56.55806182121972,
+          "FPR95_percent": 85.46124437804737,
+          "normal_image_pixel_FPR95_percent": 81.72018868582589,
+          "small_region_hit_percent": 90.12345679012346
+        },
+        {
+          "category": "leather",
+          "AP_loc": 35.83614661590565,
+          "I_AUROC": 96.09375,
+          "FPR95_percent": 3.978532553296425,
+          "normal_image_pixel_FPR95_percent": 1.7963409423828125,
+          "small_region_hit_percent": 92.20779220779221
+        },
+        {
+          "category": "tile",
+          "AP_loc": 56.238303282884814,
+          "I_AUROC": 98.84559884559884,
+          "FPR95_percent": 19.950659925253365,
+          "normal_image_pixel_FPR95_percent": 12.442710182883522,
+          "small_region_hit_percent": 80.0
+        },
+        {
+          "category": "wood",
+          "AP_loc": 34.579926655250425,
+          "I_AUROC": 98.6842105263158,
+          "FPR95_percent": 66.11042623825593,
+          "normal_image_pixel_FPR95_percent": 61.82668585526315,
+          "small_region_hit_percent": 96.875
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 32.194711989421066,
+        "I_AUROC": 87.19523274584998,
+        "FPR95_percent": 47.59929685475616,
+        "normal_image_pixel_FPR95_percent": 44.69511150743402,
+        "small_region_hit_percent": 91.84124979958314
+      }
+    },
+    "ordinary": {
+      "rows": [
+        {
+          "category": "carpet",
+          "AP_loc": 50.16238711162393,
+          "I_AUROC": 98.15409309791332,
+          "FPR95_percent": 4.504204794827298,
+          "normal_image_pixel_FPR95_percent": 0.008065359933035714,
+          "small_region_hit_percent": 88.63636363636364
+        },
+        {
+          "category": "grid",
+          "AP_loc": 27.106132823859518,
+          "I_AUROC": 99.83291562238931,
+          "FPR95_percent": 8.70323181513034,
+          "normal_image_pixel_FPR95_percent": 2.5844029017857144,
+          "small_region_hit_percent": 97.53086419753086
+        },
+        {
+          "category": "leather",
+          "AP_loc": 36.64381308547587,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 3.5168172235002926,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 100.0
+        },
+        {
+          "category": "tile",
+          "AP_loc": 46.135909163399624,
+          "I_AUROC": 99.8917748917749,
+          "FPR95_percent": 13.477612484708365,
+          "normal_image_pixel_FPR95_percent": 0.1708984375,
+          "small_region_hit_percent": 80.0
+        },
+        {
+          "category": "wood",
+          "AP_loc": 36.324621412956155,
+          "I_AUROC": 98.42105263157896,
+          "FPR95_percent": 22.556216051580304,
+          "normal_image_pixel_FPR95_percent": 2.381334806743421,
+          "small_region_hit_percent": 98.95833333333334
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 39.274572719463016,
+        "I_AUROC": 99.2599672487313,
+        "FPR95_percent": 10.55161647394932,
+        "normal_image_pixel_FPR95_percent": 1.0289403011924343,
+        "small_region_hit_percent": 93.02511223344557
+      }
+    },
+    "response": {
+      "rows": [
+        {
+          "category": "carpet",
+          "AP_loc": 57.10731747370696,
+          "I_AUROC": 97.95345104333867,
+          "FPR95_percent": 3.9949427681624488,
+          "normal_image_pixel_FPR95_percent": 0.012751988002232144,
+          "small_region_hit_percent": 84.0909090909091
+        },
+        {
+          "category": "grid",
+          "AP_loc": 26.808622960988064,
+          "I_AUROC": 98.99749373433583,
+          "FPR95_percent": 5.766657841737502,
+          "normal_image_pixel_FPR95_percent": 0.8348010835193452,
+          "small_region_hit_percent": 96.91358024691358
+        },
+        {
+          "category": "leather",
+          "AP_loc": 37.81664655662982,
+          "I_AUROC": 100.0,
+          "FPR95_percent": 3.266229087000604,
+          "normal_image_pixel_FPR95_percent": 0.0,
+          "small_region_hit_percent": 98.7012987012987
+        },
+        {
+          "category": "tile",
+          "AP_loc": 48.38297115434034,
+          "I_AUROC": 99.24242424242425,
+          "FPR95_percent": 12.788324485696007,
+          "normal_image_pixel_FPR95_percent": 0.26069409919507575,
+          "small_region_hit_percent": 90.0
+        },
+        {
+          "category": "wood",
+          "AP_loc": 35.29123901056513,
+          "I_AUROC": 97.80701754385964,
+          "FPR95_percent": 25.011130300051992,
+          "normal_image_pixel_FPR95_percent": 3.0792236328125,
+          "small_region_hit_percent": 98.95833333333334
+        }
+      ],
+      "macro_mean": {
+        "AP_loc": 41.081359431246064,
+        "I_AUROC": 98.80007731279169,
+        "FPR95_percent": 10.165456896529712,
+        "normal_image_pixel_FPR95_percent": 0.8374941607058306,
+        "small_region_hit_percent": 93.73282427449094
+      }
+    }
+  },
+  "efficiency": {
+    "original": {
+      "parameters": 33719363.0,
+      "MACs_per_image": 48254943490.0,
+      "median_batch_ms": 149.53036880493164,
+      "peak_allocated_bytes": 5093917184.0,
+      "contended": false
+    },
+    "anchor": {
+      "parameters": 25651009.0,
+      "MACs_per_image": 15222177792.0,
+      "median_batch_ms": 83.3937931060791,
+      "peak_allocated_bytes": 1849849344.0,
+      "contended": false
+    },
+    "pruned_untrained": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 73.90950393676758,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": false
+    },
+    "ordinary": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 74.21209716796875,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": false
+    },
+    "response": {
+      "parameters": 16431553.0,
+      "MACs_per_image": 10872684544.0,
+      "median_batch_ms": 74.12224006652832,
+      "peak_allocated_bytes": 1814013440.0,
+      "contended": false
+    }
+  },
+  "note": "Single-seed exploratory texture pilot; original and unchanged-head anchor both reported."
+}

@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-02",
+  "upstream_commit": "61e41b96fb7b80166fd58bb394bbf4d80eedff01",
+  "files": [
+    {
+      "file": "scripts/run_one.py",
+      "experiment_snapshot_sha256": "1722a3019bd42affbea6c9b4644262304243cca576da6126c3e6ed83e328a011",
+      "portfolio_sha256": "0236be1e05afde18ea6efb2540e6bd7c910cfe39272c74f46fe38a2f25186be5",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/resource_sharing.py",
+      "experiment_snapshot_sha256": "38b7a4735a514fbbad938fa2ecd1ae1168d2c10ba872ab06532231bf54d4cc95",
+      "portfolio_sha256": "38b7a4735a514fbbad938fa2ecd1ae1168d2c10ba872ab06532231bf54d4cc95",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/head_variants.py",
+      "experiment_snapshot_sha256": "91fc9bcd5a2e7f8fa62e995b412cb6d6e42398b0d55c0591a17b95a06fe9850e",
+      "portfolio_sha256": "8d42f31a1b7852d2c676d3ab8a63ca6c754db3652e635316f97623015fc4765f",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/head_distillation.py",
+      "experiment_snapshot_sha256": "d713af3c8d0d175979044e9b40930018da20111b528cc772e6a1d00f36dd1a3b",
+      "portfolio_sha256": "d713af3c8d0d175979044e9b40930018da20111b528cc772e6a1d00f36dd1a3b",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/run_head_ablation.py",
+      "experiment_snapshot_sha256": "74e7c232c4e48c3f18552c83f3aa6bef7e54803d5860249d372095ad6fda70a8",
+      "portfolio_sha256": "74e7c232c4e48c3f18552c83f3aa6bef7e54803d5860249d372095ad6fda70a8",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/profile_head_ablation.py",
+      "experiment_snapshot_sha256": "ca92bc111cbb32fe2e7b72ea32f3c35afbd093c2e6e1a2b19505f03536a43705",
+      "portfolio_sha256": "ca92bc111cbb32fe2e7b72ea32f3c35afbd093c2e6e1a2b19505f03536a43705",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/queue_reproduction.py",
+      "experiment_snapshot_sha256": "27824af37d0aa8e72e644b93540f02ec6f0c9a7f22815cf630afbe6605060392",
+      "portfolio_sha256": "431e93aad829b628932a34117dc541f00127cae1869ff64b89d41b74c0a64a6f",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/queue_head_ablation.py",
+      "experiment_snapshot_sha256": "8d9d08f6d32c2794624dff87fca0132404713f1fd6d11393f81df8d8e0085d31",
+      "portfolio_sha256": "8d9d08f6d32c2794624dff87fca0132404713f1fd6d11393f81df8d8e0085d31",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/queue_head_followup.py",
+      "experiment_snapshot_sha256": "3c471f2af93e7c87a49ee78932b0b28dc2dee0adeb23dde17a91f7ed28437e5f",
+      "portfolio_sha256": "3c471f2af93e7c87a49ee78932b0b28dc2dee0adeb23dde17a91f7ed28437e5f",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/preflight_head_followup.py",
+      "experiment_snapshot_sha256": "fd66a8cf5f2bfecfff64a1f1c30b47b54fb7d2d97df3783f67d8f1ac2eabb2af",
+      "portfolio_sha256": "fd66a8cf5f2bfecfff64a1f1c30b47b54fb7d2d97df3783f67d8f1ac2eabb2af",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "scripts/summarize_results.py",
+      "experiment_snapshot_sha256": "64e8402eca5ffbf430c9f6c57c5127e7275ad23a763008bcb6fecc8b02f14b23",
+      "portfolio_sha256": "875bf784d0b86869147b7e04f5d0fcc87fbb80d5c6f5c9a24f9680ebfd7fb486",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/audit_model_cost.py",
+      "experiment_snapshot_sha256": "c83f9b60365fb840f885231dac767b3cd266ad6595a00866e941be4e317c6d38",
+      "portfolio_sha256": "0064d0d02d302f6fe6933b910ccc4f2b5df3602d95837a171abb78ec19ebe56f",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/audit_dataset.py",
+      "experiment_snapshot_sha256": "24092df2fbe8f7d72b27c2c182db5aa78f47d0c7188dcbaec1c83d1601918b56",
+      "portfolio_sha256": "c5275fbc84bf51dc2b49333e4715c30facd6c942c7520d392763239f4bef0bff",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "scripts/preflight.py",
+      "experiment_snapshot_sha256": "e02b16cece7c7ef9e04934f7009afc92e8cafc7c242dc50085eaa1b30b8c3e87",
+      "portfolio_sha256": "992723b48cdaa3603a28628147b9b31e58aeb32a2f351b9c326855b3f0a92b8e",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/channel_pruning_full_v1/benchmark.py",
+      "experiment_snapshot_sha256": "8461c92fb82abc66aee65a80c9b55e2bb83e03714c391ca151076a3b0be2aceb",
+      "portfolio_sha256": "b2788acf2d4a6344b5bbd7cb3b894443d98c996379e870be1bf4b40f662475ca",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT; GPU telemetry index uses IOT_GPU_INDEX (default2). Model, loss and training recipe unchanged."
+    },
+    {
+      "file": "research/channel_pruning_full_v1/method.py",
+      "experiment_snapshot_sha256": "aa907106726fa4b82c1a9372b8bd6cc6acabf3d96f8db024fd4904aee8845e0b",
+      "portfolio_sha256": "aa907106726fa4b82c1a9372b8bd6cc6acabf3d96f8db024fd4904aee8845e0b",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_pruning_full_v1/queue_full.py",
+      "experiment_snapshot_sha256": "0df31318ecfa46db56453954b0c9822f595f121509904b8a5132e52886e68d57",
+      "portfolio_sha256": "5757f620b0049b9dd747536b369e5bfd9bb39f24d11b64ed4d86b89bbdaa8c9a",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/contrast_pruning_v2/equal_data_control.py",
+      "experiment_snapshot_sha256": "3ee0e2d486af86fd6035e7fa83e724f38bd6cec8b05ee9b5796a83094ba2defe",
+      "portfolio_sha256": "3ee0e2d486af86fd6035e7fa83e724f38bd6cec8b05ee9b5796a83094ba2defe",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/contrast_pruning_v2/experiment_v2.py",
+      "experiment_snapshot_sha256": "3644168206be9f719de0ed04108426f00bbe15b73a27f8f040bdd4aa0d02daa6",
+      "portfolio_sha256": "42374372183c7faa3fa52992333772fe9e08c0aecfd78b580389dcbe06781bd9",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/contrast_pruning_v2/method_v2.py",
+      "experiment_snapshot_sha256": "1b26e853cd4b6428bf38319685ce0b2688afa6b3ee4215699e05e4e8d28a2858",
+      "portfolio_sha256": "1b26e853cd4b6428bf38319685ce0b2688afa6b3ee4215699e05e4e8d28a2858",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/contrast_pruning_v2/run_pilot.py",
+      "experiment_snapshot_sha256": "183c01b60fd79941f1ddbcc61a3771de97d74ccac14f657b1aa7b8ab59861846",
+      "portfolio_sha256": "b3a7a12be04b8b2a7fb06f6bb804f53ef733d80849cd76f686d6e91e534f1387",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/contrast_pruning_v2/test_method_v2.py",
+      "experiment_snapshot_sha256": "50f242dfc5205c3a330b6a3fe2b4d15c69a67b94b2307b366cdd7bf1b71465c7",
+      "portfolio_sha256": "50f242dfc5205c3a330b6a3fe2b4d15c69a67b94b2307b366cdd7bf1b71465c7",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/benchmark.py",
+      "experiment_snapshot_sha256": "ceaf87926b6ed22ab0c3ed7d3ee09130da8083fb892640450b6c9a63c7013a68",
+      "portfolio_sha256": "ceaf87926b6ed22ab0c3ed7d3ee09130da8083fb892640450b6c9a63c7013a68",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/collectors.py",
+      "experiment_snapshot_sha256": "a1298a2681b1e7308067ee5c8f0b9f4d1fec614229f865d789d3d715e1c43b32",
+      "portfolio_sha256": "2cbc99742e39008e1d591fd667dfe831bcb7a4f1ec48de134f0e85cf5802b83a",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/core.py",
+      "experiment_snapshot_sha256": "7206a7cc40127dd4b6ea21da7c3e5613ab476a02243dac6dfd73aa7dd77df67f",
+      "portfolio_sha256": "a0e6c8b7cb2bfecd2a4c7b304691c96d9e903e5c3c9a70eb65b8ff880e63aca5",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/texture_focus_v4/fit_models.py",
+      "experiment_snapshot_sha256": "9d7d551394d0d0b83152159c5ec6eb584855c7054756484e77620a55dcf9ef78",
+      "portfolio_sha256": "9d7d551394d0d0b83152159c5ec6eb584855c7054756484e77620a55dcf9ef78",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/queue_full.py",
+      "experiment_snapshot_sha256": "c123a973e7c9e3b57fd20f375356d0d58fca497834ac5066752442546dd3f79c",
+      "portfolio_sha256": "c123a973e7c9e3b57fd20f375356d0d58fca497834ac5066752442546dd3f79c",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/test_protocol.py",
+      "experiment_snapshot_sha256": "eb1c52c6475df6a11f357bd271024bbe5dac503099d7d165b54e4627c9476363",
+      "portfolio_sha256": "eb1c52c6475df6a11f357bd271024bbe5dac503099d7d165b54e4627c9476363",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/texture_focus_v4/texture_metrics.py",
+      "experiment_snapshot_sha256": "717827462b0f8cf9be38fa228a343adab73edd387546fa44b5d8fc1bbcd87f89",
+      "portfolio_sha256": "717827462b0f8cf9be38fa228a343adab73edd387546fa44b5d8fc1bbcd87f89",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_kd75_v1/benchmark.py",
+      "experiment_snapshot_sha256": "674e60641636ae5be5ef07cd52ce6ff29dbda60c79e6f3eba4d4977fbf5434cb",
+      "portfolio_sha256": "674e60641636ae5be5ef07cd52ce6ff29dbda60c79e6f3eba4d4977fbf5434cb",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_kd75_v1/experiment_config.py",
+      "experiment_snapshot_sha256": "e1a5c1750e8fb75bcd3cfd8a7794fa47b4e5b2c9d8a5143ca1051cdce6f7e78d",
+      "portfolio_sha256": "19e3ec216b674f84ead16765bac90d2bc71d6355503ad16aff352653c7523ea7",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/backbone_kd75_v1/model_kd.py",
+      "experiment_snapshot_sha256": "29dbc0ce4fca122b796ad57ca1d27f25bcf26da38f73e54e36497b2d02d8621a",
+      "portfolio_sha256": "29dbc0ce4fca122b796ad57ca1d27f25bcf26da38f73e54e36497b2d02d8621a",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_kd75_v1/queue_full.py",
+      "experiment_snapshot_sha256": "637f4be3a7ab8e2164dee8300fffaa086157b2ec798ef105de841f62dabaab62",
+      "portfolio_sha256": "637f4be3a7ab8e2164dee8300fffaa086157b2ec798ef105de841f62dabaab62",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_kd75_v1/tests.py",
+      "experiment_snapshot_sha256": "08435e04a8b7ded0ee4a3863e7eefb0a433c1d28dda1dcfcfb7ca20a185516b9",
+      "portfolio_sha256": "08435e04a8b7ded0ee4a3863e7eefb0a433c1d28dda1dcfcfb7ca20a185516b9",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_stable75_v2/benchmark.py",
+      "experiment_snapshot_sha256": "35da95c63d5ca71041fa3ffd6a619ab3d2b6c82738e21cca39d495257a40f310",
+      "portfolio_sha256": "35da95c63d5ca71041fa3ffd6a619ab3d2b6c82738e21cca39d495257a40f310",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_stable75_v2/loss_v2.py",
+      "experiment_snapshot_sha256": "24d772d999bfeca8beb8a5e487e09ce0af60210669c572d9a395919db55fcc01",
+      "portfolio_sha256": "24d772d999bfeca8beb8a5e487e09ce0af60210669c572d9a395919db55fcc01",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_stable75_v2/protocol_v2.py",
+      "experiment_snapshot_sha256": "5cb57375960ccf20e0788243a8a5302e18317adc8e433721792608eefc8639e1",
+      "portfolio_sha256": "b028f6ad185a3109af7652f113d219da1704e255e334539a3bfe461bfaec0f55",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/backbone_stable75_v2/queue_full.py",
+      "experiment_snapshot_sha256": "796e1f1ffcd49bd90eda08be630a200c351675d7f186c81270d849dd8a19954a",
+      "portfolio_sha256": "796e1f1ffcd49bd90eda08be630a200c351675d7f186c81270d849dd8a19954a",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/backbone_stable75_v2/tests.py",
+      "experiment_snapshot_sha256": "d7485d434166ba11abd2f8738ddc09c4c00da713998be54beb0bd764059e44c0",
+      "portfolio_sha256": "620106a8d59a85f886e1255c0d23fd884e10333e1f5200fd7ee01401bda747c1",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/channel_selection75_v3/benchmark.py",
+      "experiment_snapshot_sha256": "e1e2c279f4f0cd1ba91ea3eca301c3eda762622e36f1d43eda6fd6cb2a5b2e73",
+      "portfolio_sha256": "e1e2c279f4f0cd1ba91ea3eca301c3eda762622e36f1d43eda6fd6cb2a5b2e73",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_v3/protocol.py",
+      "experiment_snapshot_sha256": "f3be914d1a14502cf19fb6829b6b337aa7d65e1a950a99b77d3ff6d9992fe62a",
+      "portfolio_sha256": "19db9ff33f0b7d6f91be3354b862ff09a0013f6abc11d1a34d2280ddd0589b39",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/channel_selection75_v3/queue_full.py",
+      "experiment_snapshot_sha256": "69ac1b4a8c4ede6819229ff302a5823e43334bf90df8ee979f4336fad7ef1958",
+      "portfolio_sha256": "69ac1b4a8c4ede6819229ff302a5823e43334bf90df8ee979f4336fad7ef1958",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_v3/selection.py",
+      "experiment_snapshot_sha256": "c51d7daffc465e71f20062c012c4b4a15136c7fb4ef94b86101f19b5c41851e9",
+      "portfolio_sha256": "c51d7daffc465e71f20062c012c4b4a15136c7fb4ef94b86101f19b5c41851e9",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_v3/tests.py",
+      "experiment_snapshot_sha256": "b38bce4651528e33d857fc15b0694de95ed8d5e3b475ee2cf03d85d67ed4aa79",
+      "portfolio_sha256": "8e28be4c62c420301afea40aeaa7e2ff65f423ffd0b3e8fcb28e5490b838cc2b",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    },
+    {
+      "file": "research/channel_selection75_visa_v1/benchmark.py",
+      "experiment_snapshot_sha256": "d5276e78ff41d7d116a82f448c5d8ebf6e7e3608b11746af4dbf9313ca907f85",
+      "portfolio_sha256": "fd728aecda9b9c5f4a5c6e0c8fe1bff6ee7fce8cf82da152a4dc057010bd6781",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_visa_v1/queue_full.py",
+      "experiment_snapshot_sha256": "c07e45aec7337a1a9458d8790dd3d8f483f2cb0fefa90bb102aa45cf684227df",
+      "portfolio_sha256": "c07e45aec7337a1a9458d8790dd3d8f483f2cb0fefa90bb102aa45cf684227df",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_visa_v1/tests.py",
+      "experiment_snapshot_sha256": "59f9974c95234b8425d02976c05b0bb2b24b2566d58c5e1253301b4faea65e5d",
+      "portfolio_sha256": "59f9974c95234b8425d02976c05b0bb2b24b2566d58c5e1253301b4faea65e5d",
+      "adaptation": "No source change"
+    },
+    {
+      "file": "research/channel_selection75_visa_v1/visa_config.py",
+      "experiment_snapshot_sha256": "7d1ffb2f1ec4393385506a4c9b3f376000a7f18212dcd12bdaa2f8098c5e77c2",
+      "portfolio_sha256": "1e8b8f28524f54f8521a7c8a73032cdd95a6ae126e322254fa7a91528574400e",
+      "adaptation": "Absolute experiment root replaced by IOT_KCI_ROOT only"
+    }
+  ]
+}

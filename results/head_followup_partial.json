@@ -1,0 +1,163 @@
+{
+  "time_utc": "2026-11-10T01:37:56.089934+00:00",
+  "scope": "Only 8 jointly completed MVTec categories; one seed 42; fixed batch 32, epoch 300; partial exploratory result",
+  "rows": [
+    {
+      "variant": "icpr2024",
+      "categories": [
+        "capsule",
+        "carpet",
+        "grid",
+        "pill",
+        "screw",
+        "tile",
+        "wood",
+        "zipper"
+      ],
+      "n": 8,
+      "metrics_percent": {
+        "I-AUROC": 97.47205898165703,
+        "AP-det": 99.30773973464966,
+        "AUPRO": 91.26247763633728,
+        "AP-loc": 43.55928506702185,
+        "seg-I-AUROC": 98.25317338109016
+      },
+      "screw_metrics_percent": {
+        "I-AUROC": 90.87927341461182,
+        "AUPRO": 94.75602507591248
+      }
+    },
+    {
+      "variant": "head_dw128_v1",
+      "categories": [
+        "capsule",
+        "carpet",
+        "grid",
+        "pill",
+        "screw",
+        "tile",
+        "wood",
+        "zipper"
+      ],
+      "n": 8,
+      "metrics_percent": {
+        "I-AUROC": 95.441784709692,
+        "AP-det": 98.3281783759594,
+        "AUPRO": 91.20818823575974,
+        "AP-loc": 43.362453393638134,
+        "seg-I-AUROC": 98.30210581421852
+      },
+      "screw_metrics_percent": {
+        "I-AUROC": 71.92047834396362,
+        "AUPRO": 94.95416283607483
+      },
+      "profiles": {
+        "included": 8,
+        "excluded": [],
+        "median_paired_reduction_pct": {
+          "latency_reduction_percent": 10.349702923014963,
+          "peak_allocated_reduction_percent": 6.436234237927785,
+          "parameter_reduction_percent": 13.944747414119297,
+          "conv_linear_mac_reduction_percent": 39.91242821368394
+        },
+        "median_checkpoint_latency_ms": {
+          "original": 12.44979190826416,
+          "head_dw128_v1": 11.090176105499268
+        },
+        "peak_allocated_mib": {
+          "original": 278.68798828125,
+          "head_dw128_v1": 260.7509765625
+        },
+        "total_parameters": 29017283
+      }
+    },
+    {
+      "variant": "head_bottleneck512_v1",
+      "categories": [
+        "capsule",
+        "carpet",
+        "grid",
+        "pill",
+        "screw",
+        "tile",
+        "wood",
+        "zipper"
+      ],
+      "n": 8,
+      "metrics_percent": {
+        "I-AUROC": 97.22274988889694,
+        "AP-det": 99.02871176600456,
+        "AUPRO": 91.21459797024727,
+        "AP-loc": 43.085058592259884,
+        "seg-I-AUROC": 98.35058599710464
+      },
+      "screw_metrics_percent": {
+        "I-AUROC": 84.8124623298645,
+        "AUPRO": 94.1496193408966
+      },
+      "profiles": {
+        "included": 8,
+        "excluded": [],
+        "median_paired_reduction_pct": {
+          "latency_reduction_percent": 5.901494505342286,
+          "peak_allocated_reduction_percent": 3.7706328306640557,
+          "parameter_reduction_percent": 7.3920257627642645,
+          "conv_linear_mac_reduction_percent": 21.161681347976646
+        },
+        "median_checkpoint_latency_ms": {
+          "original": 12.362240076065063,
+          "head_bottleneck512_v1": 11.704319715499878
+        },
+        "peak_allocated_mib": {
+          "original": 278.68798828125,
+          "head_bottleneck512_v1": 268.1796875
+        },
+        "total_parameters": 31226819
+      }
+    },
+    {
+      "variant": "head_dw128_kd_v1",
+      "categories": [
+        "capsule",
+        "carpet",
+        "grid",
+        "pill",
+        "screw",
+        "tile",
+        "wood",
+        "zipper"
+      ],
+      "n": 8,
+      "metrics_percent": {
+        "I-AUROC": 96.29830569028854,
+        "AP-det": 98.79665449261665,
+        "AUPRO": 91.15769490599632,
+        "AP-loc": 43.333227187395096,
+        "seg-I-AUROC": 98.27613979578018
+      },
+      "screw_metrics_percent": {
+        "I-AUROC": 80.34433126449585,
+        "AUPRO": 94.7169542312622
+      },
+      "profiles": {
+        "included": 8,
+        "excluded": [],
+        "median_paired_reduction_pct": {
+          "latency_reduction_percent": 10.785690038529587,
+          "peak_allocated_reduction_percent": 6.436234237927785,
+          "parameter_reduction_percent": 13.944747414119297,
+          "conv_linear_mac_reduction_percent": 39.91242821368394
+        },
+        "median_checkpoint_latency_ms": {
+          "original": 12.356351852416992,
+          "head_dw128_kd_v1": 11.024896144866943
+        },
+        "peak_allocated_mib": {
+          "original": 278.68798828125,
+          "head_dw128_kd_v1": 260.7509765625
+        },
+        "total_parameters": 29017283
+      }
+    }
+  ]
+}

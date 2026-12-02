@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.1.0+cu118
+torchvision==0.16.0+cu118
+numpy==1.26.0
+anomalib==0.7.0
+albumentations==1.3.1
+pytorch-lightning==1.9.5
+torchmetrics==0.10.3
+timm==0.6.12
+kornia==0.6.9
+setuptools==69.5.1
+tqdm

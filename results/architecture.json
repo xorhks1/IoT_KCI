@@ -1,0 +1,257 @@
+{
+  "source_commit": "61e41b96fb7b80166fd58bb394bbf4d80eedff01",
+  "device": "CPU",
+  "cpu_threads": 2,
+  "input_shape": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "parameters_by_module": {
+    "backbone": 24862528,
+    "adaptor": 2360832,
+    "segmentation": 1576960,
+    "classification": 4919043
+  },
+  "total_parameters": 33719363,
+  "conv_linear_macs_by_module": {
+    "backbone": 11998855168,
+    "adaptor": 9663676416,
+    "segmentation": 6446645248,
+    "classification": 20145766658
+  },
+  "total_conv_linear_macs": 48254943490,
+  "mac_convention": "One multiply-accumulate = one MAC. Conv/Linear only; excludes interpolation, pooling, normalization, activation and blur.",
+  "output_tensor_storage": {
+    "feature_extractor_with_resize_pool": {
+      "shape": [
+        1,
+        1536,
+        64,
+        64
+      ],
+      "bytes": 25165824
+    },
+    "adaptor": {
+      "shape": [
+        1,
+        1536,
+        64,
+        64
+      ],
+      "bytes": 25165824
+    },
+    "segmentation": {
+      "shape": [
+        1,
+        1,
+        64,
+        64
+      ],
+      "bytes": 16384
+    },
+    "classification_conv": {
+      "shape": [
+        1,
+        128,
+        64,
+        64
+      ],
+      "bytes": 2097152
+    },
+    "classification_linear": {
+      "shape": [
+        1,
+        1
+      ],
+      "bytes": 4
+    },
+    "anomaly_map_postprocess": {
+      "shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "bytes": 262144
+    }
+  },
+  "cpu_ms": {
+    "backbone_only": {
+      "median": 161.3914247136563,
+      "mean": 161.79484435512373,
+      "min": 158.17841794341803,
+      "max": 167.02995682135224,
+      "n": 12
+    },
+    "feature_extractor_with_resize_pool": {
+      "median": 273.1473345775157,
+      "mean": 274.09402874764055,
+      "min": 266.9677520170808,
+      "max": 286.0981342382729,
+      "n": 12
+    },
+    "adaptor": {
+      "median": 102.04924689605832,
+      "mean": 103.01024730627735,
+      "min": 101.89371602609754,
+      "max": 107.59906563907862,
+      "n": 12
+    },
+    "segmentation": {
+      "median": 73.28113494440913,
+      "mean": 74.0196315261225,
+      "min": 71.06862030923367,
+      "max": 82.82703114673495,
+      "n": 12
+    },
+    "classification_conv": {
+      "median": 207.0919934194535,
+      "mean": 207.27290508026877,
+      "min": 204.11454373970628,
+      "max": 211.09508210793138,
+      "n": 12
+    },
+    "classification_linear": {
+      "median": 0.054865144193172455,
+      "mean": 0.055353816909094654,
+      "min": 0.049490947276353836,
+      "max": 0.0667809508740902,
+      "n": 12
+    },
+    "discriminator_total": {
+      "median": 284.0258909855038,
+      "mean": 284.46559646787745,
+      "min": 277.733544819057,
+      "max": 294.3141511641443,
+      "n": 12
+    },
+    "anomaly_map_postprocess": {
+      "median": 11.244691908359528,
+      "mean": 11.46555928668628,
+      "min": 11.123116128146648,
+      "max": 14.17347090318799,
+      "n": 12
+    },
+    "model_total": {
+      "median": 674.0938026923686,
+      "mean": 676.3494275510311,
+      "min": 670.1188744045794,
+      "max": 692.2641210258007,
+      "n": 12
+    }
+  },
+  "timing_limits": "CPU 2 threads on shared server; hook-instrumented model forward. Not A6000 latency, not target-edge latency, no I/O. Nested module times overlap; do not sum them.",
+  "classification_candidate": {
+    "description": "1x1 1537->128, depthwise 5x5, pointwise 1x1 128->128, existing pooling and score layer",
+    "parameters": 217731,
+    "conv_linear_macs": 886046978,
+    "hypothetical_total_params": 29018051,
+    "hypothetical_total_conv_linear_macs": 28995223810,
+    "status": "Analytical cost estimate only. No training or latency validation."
+  },
+  "largest_conv_linear_layers": [
+    {
+      "name": "discriminator.dec_head.0",
+      "output_shape": [
+        1,
+        128,
+        64,
+        64
+      ],
+      "macs": 20145766400
+    },
+    {
+      "name": "feature_adaptor.projection",
+      "output_shape": [
+        1,
+        1536,
+        64,
+        64
+      ],
+      "macs": 9663676416
+    },
+    {
+      "name": "discriminator.seg.0",
+      "output_shape": [
+        1,
+        1024,
+        64,
+        64
+      ],
+      "macs": 6442450944
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer1.0.conv2",
+      "output_shape": [
+        1,
+        128,
+        64,
+        64
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer1.1.conv2",
+      "output_shape": [
+        1,
+        128,
+        64,
+        64
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer1.2.conv2",
+      "output_shape": [
+        1,
+        128,
+        64,
+        64
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer2.0.conv2",
+      "output_shape": [
+        1,
+        256,
+        32,
+        32
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer2.1.conv2",
+      "output_shape": [
+        1,
+        256,
+        32,
+        32
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer2.2.conv2",
+      "output_shape": [
+        1,
+        256,
+        32,
+        32
+      ],
+      "macs": 603979776
+    },
+    {
+      "name": "feature_extractor.feature_extractor.layer2.3.conv2",
+      "output_shape": [
+        1,
+        256,
+        32,
+        32
+      ],
+      "macs": 603979776
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "dataset": "mvtec",
+    "seed": 42,
+    "categories_completed": 15,
+    "categories_required": 15,
+    "full_dataset_complete": true,
+    "observed_mean_percent": {
+      "I-AUROC": 98.09923847516377,
+      "AP-det": 99.38034852345784,
+      "seg-I-AUROC": 98.46754908561707,
+      "seg-AP-det": 99.40735260645549,
+      "P-AUROC": 97.52854824066162,
+      "AUPRO": 91.21609489123027,
+      "AP-loc": 50.0904310743014
+    },
+    "paper_five_seed_mean_percent": {
+      "I-AUROC": 98.4,
+      "AUPRO": 91.1
+    },
+    "delta_percentage_points": {
+      "I-AUROC": -0.30076152483623275,
+      "AUPRO": 0.11609489123027572
+    },
+    "comparison_note": "One local seed versus published five-run mean; not statistical equivalence."
+  },
+  {
+    "dataset": "visa",
+    "seed": 42,
+    "categories_completed": 12,
+    "categories_required": 12,
+    "full_dataset_complete": true,
+    "observed_mean_percent": {
+      "I-AUROC": 93.02032192548117,
+      "AP-det": 94.65748369693756,
+      "seg-I-AUROC": 93.62713793913522,
+      "seg-AP-det": 95.187675456206,
+      "P-AUROC": 98.41784636179605,
+      "AUPRO": 87.26624647776285,
+      "AP-loc": 34.835547767579556
+    },
+    "paper_five_seed_mean_percent": {
+      "I-AUROC": 93.4,
+      "AUPRO": 87.4
+    },
+    "delta_percentage_points": {
+      "I-AUROC": -0.37967807451883573,
+      "AUPRO": -0.13375352223715709
+    },
+    "comparison_note": "One local seed versus published five-run mean; not statistical equivalence."
+  }
+]
