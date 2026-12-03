@@ -44,7 +44,7 @@ flowchart LR
 | 실험 | 범위 | 조건 |
 | --- | --- | --- |
 | 원본 및 초기 Head 축소 | MVTec AD 15범주, VisA 12범주 | 정상 전용 학습, seed 42, batch 32, 300 epoch |
-| Head 후속 탐색 | 비교 모델이 공동 완료한 8범주 | 해당 8범주의 평균 성능 비교 |
+| Head 후속 탐색 | 공통 평가한 MVTec 8범주 | 해당 8범주의 평균 성능 비교 |
 | 백본 75% 유지와 복원 항 비교 | MVTec AD 재질 5종 | carpet, grid, leather, tile, wood |
 | 네 가지 채널 선택 | MVTec 재질 5종, VisA 12범주 | 동일 채널 유지율과 일반 증류 학습량 |
 

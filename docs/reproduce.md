@@ -59,7 +59,7 @@ python run.py scripts/run_head_ablation.py --dataset mvtec --category carpet --v
 python run.py scripts/run_head_ablation.py --dataset mvtec --category carpet --variant head_dw128_kd_v1
 ```
 
-`head_dw128_v1`은 128채널 depthwise 구조, `head_bottleneck512_v1`은 덜 줄인 512 bottleneck 구조, `head_dw128_kd_v1`은 축소 Head에 분류 지식 증류를 적용한 모델이다. 데이터셋과 범주 인자를 바꿔 반복한다. 보고서에서 후속 두 모델의 비교는 공동 완료 8범주이며 전체 평균으로 해석하지 않는다. 가중치는 `runs/<variant>_seed42/<dataset>/<category>/`에 생성된다.
+`head_dw128_v1`은 128채널 depthwise 구조, `head_bottleneck512_v1`은 덜 줄인 512 bottleneck 구조, `head_dw128_kd_v1`은 축소 Head에 분류 지식 증류를 적용한 모델이다. 데이터셋과 범주 인자를 바꿔 반복한다. 보고서에서 후속 두 모델의 비교는 공통 평가한 MVTec 8범주이며 전체 평균으로 해석하지 않는다. 가중치는 `runs/<variant>_seed42/<dataset>/<category>/`에 생성된다.
 
 ## 4. 백본 실험에 필요한 512채널 교사 준비
 
