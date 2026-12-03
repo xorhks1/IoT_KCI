@@ -4,7 +4,7 @@
 
 공식 안내: https://www.mvtec.com/company/research/datasets/mvtec-ad
 
-제출 보고서의 원본·초기 Head 비교는 15범주 전체, 백본 복원 비교는 carpet·grid·leather·tile·wood 5개 재질이다. 범주 선택 이유는 표면 무늬에서 결함 위치와 배경 오탐의 변화를 분석하기 위함이다.
+원본 재현과 초기 Head 비교에는 15범주 전체를 사용했다. 백본 복원 실험은 carpet·grid·leather·tile·wood 5개 재질을 대상으로, 표면 무늬에서 결함 위치와 배경 오탐이 어떻게 달라지는지 분석했다.
 
 공식 페이지에서 이용 조건을 확인하고 다운로드한 뒤 다음 구조로 배치한다. 이 저장소는 데이터 원본을 재배포하지 않는다.
 
@@ -36,6 +36,3 @@ python upstream/SuperSimpleNet/datamodules/setup/prepare_visa.py datasets/visa
 
 다운로드가 제공처 변경으로 실패하면 공식 안내의 현재 파일을 받아 같은 공식 분할을 적용한다. 전체 이미지가 저장소에 포함되어 있지 않다.
 
-## 보고서 범위 밖
-
-KSDD2·SensumSODF의 재현 결과나 성능 개선을 이 포트폴리오의 성과로 제시하지 않는다. 일부 공용 코드가 해당 데이터 이름을 받아도 보고서 결과가 있는 범위와 구분한다.

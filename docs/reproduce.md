@@ -1,14 +1,15 @@
 # 실행 방법
 
-이 문서는 보고서의 기존 실험을 다시 실행하기 위한 순서이다. 공개용 코드의 CPU 검증과 전체 재학습은 구분한다. 저장소를 준비하는 작업만으로 학습이 시작되지는 않는다.
+실험 환경과 데이터 준비부터 원본 재현, 경량화 학습, 평가까지의 실행 순서를 정리했다.
 
 ## 1. 환경
 
-Linux, Python 3.10, CUDA를 지원하는 NVIDIA GPU를 기준으로 한다. 기존 실험 장치는 RTX A6000이었다. 설치·데이터·ImageNet 초기 가중치 준비에는 인터넷이 필요하다. 실제 사용한 패키지 목록은 `provenance/environment.lock.txt`, 재설치용 의존성은 `requirements.txt`에 있다.
+실험에 사용한 하드웨어와 측정 조건은 [실험 환경](../README.md#실험-환경)에서 확인할 수 있다. 아래 명령은 Linux와 Python 3.10을 기준으로 한다. 설치·데이터·ImageNet 초기 가중치 준비에는 인터넷이 필요하다. 실제 사용한 패키지 목록은 `provenance/environment.lock.txt`, 재설치용 의존성은 `requirements.txt`에 있다.
 
 ```bash
 python3.10 -m venv .venv
 source .venv/bin/activate
+export IOT_GPU_INDEX=0
 python -m pip install -r requirements.txt
 python tools/setup_project.py
 python run.py --check
@@ -16,7 +17,7 @@ python run.py --check
 
 `setup_project.py`는 원본 저장소를 고정 커밋으로 받고 빈 결과 폴더를 만든다. 기존 원본 체크아웃에 수정이 있으면 덮어쓰지 않는다. 데이터는 [data.md](data.md)의 공식 경로와 분할을 따른다.
 
-기본 GPU는 물리 장치 2번이며, GPU가 하나라면 `export IOT_GPU_INDEX=0`을 먼저 지정한다. 명령은 한 번에 하나씩 실행한다. GPU 여유 메모리가 부족하면 중단하며 배치를 자동으로 줄이지 않는다. 메모리 할당 제한과 반복 사이 대기는 다른 연구와 공유하기 위한 장치이며, GPU 사용률을 하드웨어적으로 고정하는 기능은 아니다.
+`IOT_GPU_INDEX`는 재실행할 환경에 맞게 지정한다. 명령은 한 번에 하나씩 실행한다. 여유 메모리가 부족하면 중단하며 배치 크기는 자동으로 줄이지 않는다.
 
 아래 단계는 처음 받은 **새 저장소**에서 수행한다. 이전 서버의 `reports/` 매니페스트를 복사하지 않는다. 경로와 소스 해시가 달라져 검증에 실패할 수 있다. `results/`는 과거 결과의 읽기용 기록이고, 새 실행 결과는 `runs/`와 `reports/`에 따로 생긴다. 과거 자동 큐 파일은 수행 이력으로 보존했으며 공개 재실행은 아래 명령을 사용한다.
 
@@ -92,7 +93,7 @@ python run.py research/backbone_kd75_v1/benchmark.py profile --category carpet
 python run.py --cpu research/backbone_kd75_v1/benchmark.py summarize
 ```
 
-두 방법 모두 100 epoch, epoch당 6회 갱신이다. 정상 32장과 대응 합성 32장의 순서를 공유하며 각 forward의 배치는 32이다. 모든 범주의 두 모델이 완료되어야 시험 추론이 허용된다.
+두 방법 모두 100 epoch, epoch당 6회 갱신이다. 정상 32장과 대응 합성 32장을 같은 순서로 입력하며 각 forward의 배치는 32이다. 모든 범주의 두 모델이 완료되어야 시험 추론이 허용된다.
 
 ## 6. 복원 항의 2×2 비교
 
@@ -165,4 +166,4 @@ python run.py --cpu research/backbone_stable75_v2/tests.py
 python tools/check_report_alignment.py
 ```
 
-AP-loc·I-AUROC는 높을수록, 배경 픽셀 FPR95는 낮을수록 좋다. FPR95는 제품 단위 오탐률이 아니다. 속도는 같은 GPU·정밀도·입력·배치에서 비교하며 공유 GPU의 다른 작업에 따라 달라진다. 파라미터·MAC·할당 메모리와 함께 해석한다. 원래 보고된 수치는 [report-results.md](report-results.md)에 그대로 보존했다.
+AP-loc·I-AUROC는 높을수록, 배경 픽셀 FPR95는 낮을수록 좋다. FPR95는 제품 단위 오탐률이 아니다. 같은 측정 조건에서 처리 시간을 비교하고, 파라미터·MAC·메모리 사용량을 함께 살펴본다. 기존 실험 수치는 [실험 결과](report-results.md)에서 확인할 수 있다.
