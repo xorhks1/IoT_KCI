@@ -115,50 +115,9 @@ python run.py --cpu research/backbone_stable75_v2/benchmark.py summarize
 
 `detach_reference`는 반응 차이 항의 학생 정상 기준만 고정한다. `peak_anchor`는 강한 이상 반응을 맞추고, `detach_peak`는 둘을 함께 쓴다. 학습 후 추론에는 교사나 추가 손실이 필요하지 않다.
 
-## 7. 네 가지 채널 선택 비교
+## 7. 검증과 결과 해석
 
-MVTec은 4·5절의 교사와 준비 파일이 필요하다. 네 모델의 복원 학습은 모두 일반 증류로 통일한다.
-
-```bash
-for c in $TEXTURES; do
-  python run.py research/channel_selection75_v3/benchmark.py prepare --category "$c" || exit 1
-  for m in magnitude taylor defect defect_nuisance; do
-    python run.py research/channel_selection75_v3/benchmark.py "train_$m" --category "$c" || exit 1
-  done
-done
-for c in $TEXTURES; do
-  python run.py research/channel_selection75_v3/benchmark.py infer --category "$c" || exit 1
-  python run.py --cpu research/channel_selection75_v3/benchmark.py metrics --category "$c" || exit 1
-done
-python run.py research/channel_selection75_v3/benchmark.py profile --category carpet
-python run.py --cpu research/channel_selection75_v3/benchmark.py summarize
-```
-
-VisA는 원본 12범주의 체크포인트와 정상 128장으로 보정한 Head를 사용한다. 준비와 학습을 모두 마친 다음 평가한다.
-
-```bash
-for c in $VISA; do
-  python run.py --cpu research/channel_pruning_full_v1/benchmark.py calibrate --dataset visa --category "$c" || exit 1
-  python run.py research/channel_pruning_full_v1/benchmark.py infer --dataset visa --category "$c" || exit 1
-  python run.py research/channel_selection75_visa_v1/benchmark.py calibrate --category "$c" || exit 1
-  python run.py research/channel_selection75_visa_v1/benchmark.py prepare --category "$c" || exit 1
-  for m in magnitude taylor defect defect_nuisance; do
-    python run.py research/channel_selection75_visa_v1/benchmark.py "train_$m" --category "$c" || exit 1
-  done
-done
-for c in $VISA; do
-  python run.py research/channel_selection75_visa_v1/benchmark.py infer --category "$c" || exit 1
-  python run.py --cpu research/channel_selection75_visa_v1/benchmark.py metrics --category "$c" || exit 1
-done
-python run.py research/channel_selection75_visa_v1/benchmark.py profile --category pcb1
-python run.py --cpu research/channel_selection75_visa_v1/benchmark.py summarize
-```
-
-단계별 `complete.json`은 완료 증거이고 `last.pt`는 학습 재개용이다. 부분 수집 파일이나 소스 해시 충돌이 발생하면 원인을 확인한 뒤 별도 새 폴더에서 실행한다. 완료 여부를 수동으로 위조하거나 시험 결과를 보고 체크포인트를 골라서는 같은 비교가 되지 않는다.
-
-## 8. 검증과 결과 해석
-
-다음 검증은 GPU 학습 없이 물리적 가지치기의 형태, 동일 배치에서 분리 계산한 기울기, 보고서 표 대응을 확인한다.
+다음 명령으로 물리적 가지치기의 형태, 동일 배치에서 분리 계산한 기울기, 문서 수치와 저장된 결과의 일치 여부를 확인할 수 있다. 공개 코드에서 확인한 항목은 [검증 기록](validation.md)에 남겼다.
 
 ```bash
 python run.py --cpu research/backbone_kd75_v1/tests.py
@@ -166,4 +125,4 @@ python run.py --cpu research/backbone_stable75_v2/tests.py
 python tools/check_report_alignment.py
 ```
 
-AP-loc·I-AUROC는 높을수록, 배경 픽셀 FPR95는 낮을수록 좋다. FPR95는 제품 단위 오탐률이 아니다. 같은 측정 조건에서 처리 시간을 비교하고, 파라미터·MAC·메모리 사용량을 함께 살펴본다. 기존 실험 수치는 [실험 결과](report-results.md)에서 확인할 수 있다.
+검사 성능과 계산 비용은 함께 비교한다. 지표 정의와 기존 실험 수치는 [실험 결과](report-results.md)에서 확인할 수 있다. 별도로 수행한 탐색의 명령과 결과는 [채널 선택 실험 기록](archive/channel-selection.md)에 보존했다.

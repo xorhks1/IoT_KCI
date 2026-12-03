@@ -1,15 +1,25 @@
 {
-  "report_sha256": "bfc930dcd598bf6cce96f823f4b448f4ece7198631cbc5c566d52913bca410f3",
-  "basis": "2026-12-02 13-page condensed report; table values are copied, not recomputed or cherry-picked",
+  "report_sha256": "6fe6b7b706191eb943a3f7d15432436c40b157d253f6b2cca16d5b94e77486c1",
+  "basis": "2026-12-03 saved report: research flow, methods, recovery experiments and benchmark explanations",
   "report_sections": [
-    "Project overview",
-    "SimpleNet",
-    "SuperSimpleNet",
-    "Compression methods",
-    "Experiments",
-    "Results",
-    "Limitations"
+    "01 프로젝트 개요",
+    "02 SimpleNet에서 팀 실험까지",
+    "03 SimpleNet의 방법과 한계",
+    "04 SuperSimpleNet의 개선과 남은 과제",
+    "05 팀 실험: 재현과 분류 Head 축소",
+    "06 팀 실험: 백본 축소와 증류",
+    "07 팀 실험: 학습 방법과 성능 복원",
+    "08 팀 실험: 계산 비용 비교",
+    "09 팀 실험: 경량화 후 성능 손실 사례",
+    "10 벤치마크: MVTec AD",
+    "11 벤치마크: VisA와 평가지표",
+    "12 팀 실험의 결과와 한계"
   ],
+  "numeric_tables": ["reproduction", "head_reduction", "head_followup", "recovery", "cost", "wood"],
+  "supporting_results": [
+    "The eight-category Head follow-up table expands the reported follow-up experiment using its existing result record."
+  ],
+  "archived_exploratory_record": "docs/archive/channel-selection.md",
   "excluded_public_material": [
     "Student IDs",
     "Private server addresses",
@@ -17,8 +27,9 @@
     "Model weights",
     "Full report document"
   ],
-  "changes_since_report": [
-    "Section 1.2 application and extension is a prospective discussion, not a measured deployment result",
-    "Use RTX A6000 as the GPU name"
+  "notes": [
+    "Existing training code and raw experiment results are unchanged.",
+    "Industrial deployment is a future extension, not an evaluated result.",
+    "Normal-image pixel FPR95 is 0.960 for ordinary continuation, 0.697 for response continuation, and 0.773 for combined recovery; baseline names are stated explicitly."
   ]
 }
